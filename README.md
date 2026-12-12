@@ -38,6 +38,31 @@ One copy in `~/.agents/skills/` serves Codex and Gemini CLI, and Hermes can be p
 
 Then ask your agent to "ICM this", "structure this for agents", or "build me a workspace for X".
 
+## Repository map
+
+This repo is the skill itself, laid out in the [Agent Skills](https://agentskills.io) format. Each folder has a README saying what it is for and what belongs in it.
+
+```
+icm-architect/
+├── SKILL.md                  the method; agents load this first and it routes to the rest
+├── README.md                 this file: what the skill is, how to install it, the map
+├── LICENSE                   MIT
+├── references/               detail SKILL.md routes to, read only when a step needs it
+│   ├── core.md               context hierarchy, contract format, naming, library rules
+│   ├── forms.md              the five forms: skeletons, moves, failure modes
+│   ├── system-map.md         the System map audit pipeline
+│   └── bundle-from-sources.md  Knowledge bundle built from transcripts and research
+├── assets/
+│   └── templates/            blank starters a workspace copies (entry, contracts, notes)
+└── scripts/                  optional stdlib Python a workspace copies into _tools/
+    ├── links.py              check that links and input paths resolve; write the graph
+    ├── viz.py                draw graphs as one interactive viz.html
+    ├── index.py              generate _index.md from notes
+    └── quotes.py             check quotes against their sources
+```
+
+Folder READMEs: [references/](references/README.md) · [assets/](assets/README.md) · [assets/templates/](assets/templates/README.md) · [scripts/](scripts/README.md)
+
 ## What's inside
 
 - `SKILL.md`: the method. Load it first; it routes to the rest.
