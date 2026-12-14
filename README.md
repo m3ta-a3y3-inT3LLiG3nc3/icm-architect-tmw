@@ -68,6 +68,7 @@ Folder READMEs: [references/](references/README.md) · [assets/](assets/README.m
 - `SKILL.md`: the method. Load it first; it routes to the rest.
 - `references/`: the detail, read only when a step needs it.
 - `assets/templates/`: blank starters a workspace copies.
+- `workspaces/orbit-agents/`: a small Record library built with this skill. It pins one fixed Orbit `agent.id` per desktop helper and keeps read-only roster audits.
 - `scripts/`: optional standard-library Python 3 that a workspace copies into `_tools/`. They check that links and input paths resolve, draw a workspace (or several) as one interactive graph, generate indexes, and check quotes against their sources. An agent without a shell can skip them.
 
 MIT licensed, like the protocol it serves.
